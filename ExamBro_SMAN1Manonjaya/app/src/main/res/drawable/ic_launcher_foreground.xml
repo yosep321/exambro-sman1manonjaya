@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Perisai Keamanan Ujian -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,24 L78,34 V52 C78,67 67.5,80.5 54,84 C40.5,80.5 30,67 30,52 V34 Z" />
+    <!-- Ikon Gembok / Ujian -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M45,51 H63 V66 H45 Z" />
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M48,51 V46 C48,42.5 50.7,40 54,40 C57.3,40 60,42.5 60,46 V51" />
+</vector>
