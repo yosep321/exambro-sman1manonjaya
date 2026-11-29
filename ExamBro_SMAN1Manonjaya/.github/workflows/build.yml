@@ -1,12 +1,4 @@
-name: Build ExamBro APK
-
-on:
-  push:
-    branches: [ main, master ]
-  workflow_dispatch:
-
-jobs:
-  build:
+build:
     runs-on: ubuntu-latest
 
     steps:
